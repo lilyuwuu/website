@@ -47,20 +47,23 @@ Public profiles:
 
 ### Typing
 
-Recently, I've gotten into semi-competitive typing. I practice primarily on [TypeGG](https://typegg.io/user/lilyuwuu).
+Recently, I've gotten into semi-competitive typing. I practice primarily on [TypeGG](https://typegg.io/user/lilyuwuu), but I also have a [Monkeytype](https://monkeytype.com/profile/lilyuwuu).
 
 General statistics:
 
-- Top 10 world (among TypeGG users); #1 in Canada (technically)
+- Top 10(ish) world (among TypeGG users); #1 in Canada (technically)
     - 37,000 pp (ppv0.8)
 - Speed:
     - ~170 WPM on sustained (10,000 character) endurance quotes
-    - ~190 "normalized WPM" (adjusted for quote difficulty)
+    - ~195 "normalized WPM" (adjusted for quote difficulty)
     - ~200 WPM peak on random-word tests (1 minute)
+- Competition:
+    - Tied 5th TGGC 2026 ([VOD](<https://www.youtube.com/watch?v=ZUpD9xXuJQo>), [bracket](<https://challonge.com/tggc2026>))
 
 Quotes I'm most proud of:
 
-- Best play: [Linux Network Servers - List of Tables](https://typegg.io/solo/lotc1tb_0173) (~150 WPM for 13 minutes/9600 characters of mostly technical terms and newlines)
+- Best play: [Final Sentence - The city does not know your name](https://typegg.io/solo/tcdnkyn_1779) (~220 WPM for 1.5 minutes)
+- Best play (complex): [Linux Network Servers - List of Tables](https://typegg.io/solo/lotc1tb_0173) (~150 WPM for 13 minutes/9600 characters of mostly technical terms and newlines)
 - Best medium-length endurance: [The sport of mountain biking](https://typegg.io/solo/tsombio_9020) (~205 WPM for 3 minutes/3100 characters)
 - Best long-term endurance: [The New Science of Narcissism - Smart ways](https://typegg.io/solo/taswtun_1082) (~180 WPM for 8 minutes/7800 characters)
 
